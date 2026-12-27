@@ -9,12 +9,6 @@ Lightweight Fabric and NeoForge mod that upgrades vanilla Minecraft barrels from
 - **Use in already existing Worlds:** Existing 27-slot barrels in your worlds will automatically expand to 54 slots while keeping all stored items intact.
 - **Both Server and Client Side:** Works in Singleplayer (mod installed on client) and on servers (mod installed server-side). 
 
-## Requirements
-
-- **Minecraft:** `26.3`
-- **Mod Loader:** [Fabric Loader](https://fabricmc.net/) `0.20.1` or newer
-- **Dependencies:** [Fabric API](https://modrinth.com/mod/fabric-api)
-
 ## Compatibility
 
 - **Adding to an existing world:** Safe, existing barrels keep their contents and gain 27 extra empty slots.
