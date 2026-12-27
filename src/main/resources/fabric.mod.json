@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "morebarrelslots",
+	"version": "${version}",
+	"name": "More Barrel Slots",
+	"description": "Expands vanilla barrels from 27 slots (3 rows) to 54 slots (6 rows), matching the capacity of a double chest.",
+	"authors": [
+		"pac"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/morebarrelslots/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.pac.morebarrelslots.MoreBarrelSlots"
+		],
+		"fabric-datagen": [
+			"net.pac.morebarrelslots.MoreBarrelSlotsDataGenerator"
+		]
+	},
+	"mixins": [
+		"morebarrelslots.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
